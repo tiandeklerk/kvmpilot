@@ -1,6 +1,6 @@
 # pikonnect → harness onboarding contract
 
-The [pikonnect](https://github.com/tiandeklerk/pikonnect) Android app is where you
+The pikonnect Android app is where you
 register your PiKVMs (host, user, password, TLS, port live in its Room DB). This
 harness runs the MCP server on an always-on box. Rather than make the phone the
 server (Android kills background services, roams off-LAN, and would duplicate the
