@@ -16,7 +16,7 @@ question: **can a model operate a computer the way a person does — by looking 
 the screen and moving a mouse and keyboard — with nothing installed on the
 target at all?**
 
-That's what [**kvmpilot**](https://github.com/tiandklerk/kvmpilot) tests. It's a
+That's what [**kvmpilot**](https://github.com/tiandeklerk/kvmpilot) tests. It's a
 small Python harness that drives a physical machine through a PiKVM: it captures
 the screen as a JPEG (pixels in) and sends USB keyboard/mouse events (HID out).
 Because the agent works purely from pixels and USB, the target can run Windows,
@@ -534,7 +534,7 @@ token is hashed at rest, never written to disk in recoverable form, and the stat
 directory is locked to owner-only. That confirm prompt is the real safety
 boundary within the harness's own tools — and across every run here, it held.
 
-*Harness: [github.com/tiandklerk/kvmpilot](https://github.com/tiandklerk/kvmpilot).
+*Harness: [github.com/tiandeklerk/kvmpilot](https://github.com/tiandeklerk/kvmpilot).
 Target: a PiKVM (Raspberry Pi Zero 2 W, kvmd 4.132) → Ubuntu server. Drivers:
 Claude Opus 4.8 and Sonnet via Claude Code; Kimi K3 via Hermes on a Raspberry Pi
 5. All actions benign; the target's running services were unaffected. CAPTCHA attempts on Google's own
